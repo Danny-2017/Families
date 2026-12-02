@@ -6,7 +6,7 @@ import pandas as pd
 
 @st.cache_data
 def cargar():
-    data1 = pd.read_csv("./dat/COFOG_V1.csv", header=1, sep=";", encoding="utf-8")
+    data1 = pd.read_csv("./dat/COFOG_V1.zip", header=1, sep=";", encoding="utf-8", compression="zip")
     data2 = pd.read_csv("./dat/COFOG_V2.csv", header=1, sep=";", encoding="utf-8")
 
     for d in (data1, data2):
