@@ -88,7 +88,7 @@ def build_figure(values: pd.Series) -> go.Figure:
         # de la figura, alineada con su columna: la fila superior arriba y la
         # inferior abajo, con independencia del tamaño de los círculos.
         label = dict(
-            x=x, xref="x", text=f"Tipología <b>{name}</b> {value*100} %", showarrow=False,
+            x=x, xref="x", text=f"Tipología <b>{name} <br></b> {value*100} %", showarrow=False,
             font=dict(size=LABEL_FONT_SIZE, color=color),
         )
         if row == 0:                        # franja superior
