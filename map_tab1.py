@@ -120,7 +120,7 @@ def build_figure(values: pd.Series) -> go.Figure:
             line_widths.append(0)
 
     fig = go.Figure(go.Scatter(
-        x=xs, y=ys, mode="markers", customdata=custom*100,
+        x=xs, y=ys, mode="markers", customdata=custom,
         marker=dict(
             size=sizes, sizemode="diameter", color=fills,
             line=dict(color=line_colors, width=line_widths),
