@@ -125,7 +125,7 @@ def build_figure(values: pd.Series) -> go.Figure:
             size=sizes, sizemode="diameter", color=fills,
             line=dict(color=line_colors, width=line_widths),
         ),
-        hovertemplate="<b>%{customdata[0]}</b><br>Valor: %{customdata[1]*100}<extra></extra>",
+        hovertemplate="<b>%{customdata[0]}</b><br>Valor: %{customdata[1]}<extra></extra>",
         hoverlabel=dict(font_size=14),
     ))
 
