@@ -104,7 +104,7 @@ def build_figure(values: pd.Series) -> go.Figure:
 
         xs.append(x)
         ys.append(y)
-        custom.append([name, value])
+        custom.append([name, value*100])
 
         if value <= 0 or vmax <= 0:
             # Valor 0 -> anillo hueco pequeño de tamaño fijo
